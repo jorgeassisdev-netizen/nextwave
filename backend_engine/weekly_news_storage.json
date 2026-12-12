@@ -12427,5 +12427,120 @@
         "color": "#00e676",
         "read": false,
         "date": "Fri, 11 Dec 2026 18:55:17 GMT"
+    },
+    {
+        "categoria": "Tecnologia e Inovação",
+        "nicho_primario": "Tecnologia e Inovação",
+        "subcategorias": [
+            "Infraestrutura & DevTools",
+            "Deep Tech & Pesquisa"
+        ],
+        "headline": "OpenAI reduz custos de inferência em 90% e revoluciona o ecossistema B2C",
+        "body": "<h4 class='detail-section-title'>Dossiê Estratégico - Infraestrutura & DevTools</h4><p style='color: #00E5FF; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>1. CONTEXTUALIZAÇÃO (O AMBIENTE ANTERIOR)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Até então, o desenvolvimento de aplicações baseadas em inteligência artificial generativa enfrentava uma barreira econômica severa: os altos custos de inferência de API. Startups focadas no mercado B2C lutavam para manter margens de lucro saudáveis, visto que cada interação do usuário final gerava um custo operacional expressivo, limitando a escalabilidade de modelos de negócios baseados em alto volume.</p><p style='color: #00E5FF; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>2. O FATO (A SITUAÇÃO EM SI)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>A OpenAI anunciou oficialmente um novo modelo de linguagem revolucionário que promete cortar os custos de inferência em impressionantes 90%. Essa otimização drástica na eficiência computacional altera imediatamente a economia unitária para milhares de empresas que dependem da infraestrutura da gigante de IA para operar seus produtos no dia a dia.</p><p style='color: #00E5FF; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>3. O NOVO CENÁRIO (O QUE MUDOU)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Para os empreendedores, o cenário muda radicalmente: torna-se viável criar e escalar aplicações B2C de massa antes proibitivas. A redução de custos abre espaço para novos modelos de precificação, margens mais robustas e a viabilização de features complexas de IA em tempo real para o consumidor final, acirrando a competição no ecossistema global de tecnologia.</p><button class='mark-read-btn' id='mark-read-btn' onclick='closeNews()' style='margin-top: 40px; font-family: \"Syncopate\", sans-serif;'>Concluir Leitura Profunda</button>",
+        "color": "#00f0ff",
+        "read": false,
+        "date": "Sat, 12 Dec 2026 17:35:23 GMT"
+    },
+    {
+        "categoria": "Venture Capital & M&A",
+        "nicho_primario": "Venture Capital & M&A",
+        "subcategorias": [
+            "Tendências de Ecossistema & Verticais",
+            "Captações & Fundos"
+        ],
+        "headline": "Fundo americano injeta US$ 500M em AgTechs latino-americanas com foco no Brasil",
+        "body": "<h4 class='detail-section-title'>Dossiê Estratégico - Venture Capital & M&A</h4><p style='color: #00f2fe; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>1. CONTEXTUALIZAÇÃO (O AMBIENTE ANTERIOR)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Historicamente, o ecossistema de Venture Capital voltado para a agricultura na América Latina sofria com a escassez de grandes cheques especializados. Embora o Brasil seja uma potência global no agronegócio, as startups do setor (AgTechs) frequentemente dependiam de fundos generalistas de estágio inicial ou de investimentos corporativos (CVCs) para tracionar suas operações, limitando a escala e a expansão internacional.</p><p style='color: #00f2fe; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>2. O FATO (A SITUAÇÃO EM SI)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Um proeminente fundo de Venture Capital dos Estados Unidos acabou de fechar uma captação massiva de US$ 500 milhões dedicada exclusivamente a investir em AgTechs na América Latina. O movimento tem o Brasil como o epicentro e principal celeiro de oportunidades, mirando soluções inovadoras em produtividade, sustentabilidade, cadeia de suprimentos e fintechs rurais.</p><p style='color: #00f2fe; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>3. O NOVO CENÁRIO (O QUE MUDOU)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Para os fundadores de AgTechs, abre-se uma janela sem precedentes de liquidez e validação internacional. A chegada desse capital encorpado eleva o sarjeta de maturidade exigida, forçando as startups locais a escalarem rapidamente suas operações e a adotarem padrões globais de governança, ao mesmo tempo em que consolida o Brasil como líder indiscutível em inovação para o agronegócio mundial.</p><button class='mark-read-btn' id='mark-read-btn' onclick='closeNews()' style='margin-top: 40px; font-family: \"Syncopate\", sans-serif;'>Concluir Leitura Profunda</button>",
+        "color": "#ff9800",
+        "read": false,
+        "date": "Sat, 12 Dec 2026 17:35:25 GMT"
+    },
+    {
+        "categoria": "Cultura, Liderança & Execução",
+        "nicho_primario": "Cultura, Liderança & Execução",
+        "subcategorias": [
+            "Desenvolvimento Organizacional",
+            "Growth & Estratégia Go-to-Market"
+        ],
+        "headline": "A Crise Invisível: 70% das Startups Morrem na Base por Conflitos Societários",
+        "body": "<h4 class='detail-section-title'>Dossiê Estratégico - Cultura, Liderança & Execução</h4><p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>1. CONTEXTUALIZAÇÃO (O AMBIENTE ANTERIOR)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Historicamente, o ecossistema de inovação tem focado quase que exclusivamente na validação de produto, métricas de crescimento e captação de recursos financeiros. A premissa dominante era de que uma boa tecnologia e tração inicial resolveriam qualquer atrito interno, relegando a gestão de pessoas e o alinhamento societário a um segundo plano.</p><p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>2. O FATO (A SITUAÇÃO EM SI)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Novos estudos revelam que impressionantes 70% das startups em estágio inicial (early stage) fracassam não por falta de mercado ou dinheiro, mas devido a desentendimentos societários e falhas estruturais de cultura organizacional. Especialistas apontam que a mitigação desse risco exige a expansão de frameworks ágeis para além do desenvolvimento de software, aplicando-os também na gestão de recursos humanos e governança.</p><p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>3. O NOVO CENÁRIO (O QUE MUDOU)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>A partir de agora, fundadores e investidores devem tratar o alinhamento cultural e os acordos de sócios com o mesmo rigor técnico aplicado ao código e às finanças. O sucesso de longo prazo exige processos de RH iterativos, comunicação transparente desde o Day One e mecanismos claros de resolução de conflitos para blindar a operação contra rupturas internas.</p><button class='mark-read-btn' id='mark-read-btn' onclick='closeNews()' style='margin-top: 40px; font-family: \"Syncopate\", sans-serif;'>Concluir Leitura Profunda</button>",
+        "color": "#00e676",
+        "read": false,
+        "date": "Sat, 12 Dec 2026 17:35:27 GMT"
+    },
+    {
+        "categoria": "Tecnologia e Inovação",
+        "nicho_primario": "Tecnologia e Inovação",
+        "subcategorias": [
+            "Infraestrutura & DevTools"
+        ],
+        "headline": "AWS Lança Ferramentas Nativas para Multi-Cloud",
+        "body": "<h4 class='detail-section-title'>Dossiê Estratégico - Infraestrutura & DevTools</h4><p style='color: #00f0ff; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>1. CONTEXTUALIZAÇÃO (O AMBIENTE ANTERIOR)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Historicamente, o desenvolvimento e a orquestração de microsserviços em ambientes multi-cloud exigiam soluções complexas de terceiros, gerando altos custos operacionais e atritos severos na integração de infraestruturas heterogêneas para startups de tecnologia.</p><p style='color: #00f0ff; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>2. O FATO (A SITUAÇÃO EM SI)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>A AWS anunciou o lançamento de novas ferramentas nativas focadas especificamente na orquestração de microsserviços operando em arquiteturas multi-cloud, permitindo maior fluidez e controle centralizado para as equipes de engenharia.</p><p style='color: #00f0ff; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>3. O NOVO CENÁRIO (O QUE MUDOU)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Com essa mudança, plataformas SaaS B2B ganham capacidade de acelerar drasticamente o seu go-to-market, reduzindo a complexidade técnica inicial e permitindo que founders e engenheiros foquem no desenvolvimento do produto principal em vez da gestão de infraestrutura.</p><button class='mark-read-btn' id='mark-read-btn' onclick='closeNews()' style='margin-top: 40px; font-family: \"Syncopate\", sans-serif;'>Concluir Leitura Profunda</button>",
+        "color": "#00f0ff",
+        "read": false,
+        "date": "Sat, 12 Dec 2026 17:35:29 GMT"
+    },
+    {
+        "categoria": "Tecnologia e Inovação",
+        "nicho_primario": "Tecnologia e Inovação",
+        "subcategorias": [
+            "Cibersegurança & Privacidade",
+            "Infraestrutura & DevTools"
+        ],
+        "headline": "Novas Leis de Dados para IA Exigem Reestruturação de Startups",
+        "body": "<h4 class='detail-section-title'>Dossiê Estratégico - Cibersegurança & Privacidade</h4><p style='color: #00f0ff; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>1. CONTEXTUALIZAÇÃO (O AMBIENTE ANTERIOR)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Historicamente, o desenvolvimento de modelos de Inteligência Artificial ocorreu em um ambiente de baixa fricção regulatória no que tange à ingestão massiva de dados. Startups escalavam rapidamente coletando informações sem barreiras rígidas de privacidade, priorizando a velocidade de treinamento de algoritmos em detrimento de protocolos robustos de governança e criptografia ponta a ponta.</p><p style='color: #00f0ff; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>2. O FATO (A SITUAÇÃO EM SI)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Uma nova onda regulatória implementada de forma coordenada na União Europeia e no Brasil estabelece critérios severos para a utilização de dados de usuários por sistemas de IA. A legislação obriga as empresas a implementarem camadas rígidas de criptografia e mecanismos complexos de mitigação de riscos de vazamento, sob pena de multas severas e paralisação das operações.</p><p style='color: #00f0ff; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>3. O NOVO CENÁRIO (O QUE MUDOU)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>A partir de agora, a conformidade deixa de ser um diferencial e passa a ser questão de sobrevivência para o ecossistema. Fundadores e CTOs devem realocar recursos substanciais para arquiteturas orientadas a privacidade (Privacy by Design), integrando ferramentas de segurança desde a concepção do produto e alterando permanentemente a dinâmica de desenvolvimento no setor.</p><button class='mark-read-btn' id='mark-read-btn' onclick='closeNews()' style='margin-top: 40px; font-family: \"Syncopate\", sans-serif;'>Concluir Leitura Profunda</button>",
+        "color": "#00f0ff",
+        "read": false,
+        "date": "Sat, 12 Dec 2026 17:35:32 GMT"
+    },
+    {
+        "categoria": "Venture Capital & M&A",
+        "nicho_primario": "Venture Capital & M&A",
+        "subcategorias": [
+            "Tendências de Ecossistema & Verticais",
+            "Captações & Fundos"
+        ],
+        "headline": "Megafusão na Mobilidade Redefine o Mercado de Startups",
+        "body": "<h4 class='detail-section-title'>Dossiê Estratégico - Venture Capital & M&A</h4><p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>1. CONTEXTUALIZAÇÃO (O AMBIENTE ANTERIOR)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Historicamente, o setor de mobilidade urbana foi impulsionado por rodadas massivas de investimentos focadas em hiper crescimento e conquista de market share a qualquer custo, priorizando a queima de caixa (burn rate) em detrimento da sustentabilidade financeira de curto prazo.</p><p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>2. O FATO (A SITUAÇÃO EM SI)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Foi anunciada nesta manhã uma grande fusão entre dois importantes unicórnios do setor de mobilidade. A operação consolida forças no ecossistema e sinaliza uma nova onda de consolidação de mercado entre players maduros em busca de sinergias operacionais.</p><p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>3. O NOVO CENÁRIO (O QUE MUDOU)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Com a redução da liquidez no setor, startups menores e competidores de nicho serão forçados a pivotar suas estratégias. O foco absoluto agora recai sobre a busca acelerada por lucratividade e eficiência de capital, deixando para trás a era do crescimento desenfreado.</p><button class='mark-read-btn' id='mark-read-btn' onclick='closeNews()' style='margin-top: 40px; font-family: \"Syncopate\", sans-serif;'>Concluir Leitura Profunda</button>",
+        "color": "#ff9800",
+        "read": false,
+        "date": "Sat, 12 Dec 2026 17:35:34 GMT"
+    },
+    {
+        "categoria": "Venture Capital & M&A",
+        "nicho_primario": "Venture Capital & M&A",
+        "subcategorias": [
+            "Captações & Fundos",
+            "Análise Macro & IPOs"
+        ],
+        "headline": "Queda da Selic reaquece o mercado de Venture Capital no Brasil",
+        "body": "<h4 class='detail-section-title'>Dossiê Estratégico - Venture Capital & M&A</h4><p style='color: #00E5FF; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>1. CONTEXTUALIZAÇÃO (O AMBIENTE ANTERIOR)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Durante o ciclo de alta de juros (Selic em patamares elevados), o mercado de capitais para startups enfrentou um inverno rigoroso. Os investidores institucionais preferiram a segurança e a alta rentabilidade da renda fixa, reduzindo drasticamente o apetite pelo risco e travando novas rodadas de captação para empresas de tecnologia.</p><p style='color: #00E5FF; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>2. O FATO (A SITUAÇÃO EM SI)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>O Banco Central anunciou uma nova redução na taxa Selic. Esse movimento macroeconômico imediato redirecionou o fluxo de capital de grandes fundos e investidores institucionais de volta para a renda variável, com forte foco em private equity e venture capital, destravando o apetite por ativos de maior risco e potencial de crescimento.</p><p style='color: #00E5FF; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>3. O NOVO CENÁRIO (O QUE MUDOU)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Para os fundadores de startups, abre-se uma janela crucial para retomar conversas com investidores e preparar novas rodadas de captação (Seed e Series A+). No entanto, o ecossistema agora cobra maior maturidade e foco em eficiência de capital, exigindo que o crescimento venha acompanhado de fundamentos financeiros sólidos.</p><button class='mark-read-btn' id='mark-read-btn' onclick='closeNews()' style='margin-top: 40px; font-family: \"Syncopate\", sans-serif;'>Concluir Leitura Profunda</button>",
+        "color": "#ff9800",
+        "read": false,
+        "date": "Sat, 12 Dec 2026 17:35:36 GMT"
+    },
+    {
+        "categoria": "Cultura, Liderança & Execução",
+        "nicho_primario": "Cultura, Liderança & Execução",
+        "subcategorias": [
+            "Growth & Estratégia Go-to-Market"
+        ],
+        "headline": "IA e Análise Preditiva Reduzem o CAC em 40% com Foco em Retenção",
+        "body": "<h4 class='detail-section-title'>Dossiê Estratégico - Growth & Estratégia Go-to-Market</h4>\n\n<p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>1. CONTEXTUALIZAÇÃO (O AMBIENTE ANTERIOR)</p>\n<p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Historicamente, as estratégias de growth hacking no e-commerce dependiam fortemente de investimentos massivos no topo de funil. Startups queimavam capital precioso em tráfego pago genérico, priorizando a aquisição desenfreada de novos usuários sem a devida qualificação, o que inflacionava o Custo de Aquisição de Cliente (CAC) e comprometia o LTV (Lifetime Value).</p>\n\n<p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>2. O FATO (A SITUAÇÃO EM SI)</p>\n<p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Uma nova metodologia de growth foi validada no mercado, unindo inteligência artificial e análise preditiva para direcionar esforços de marketing e produto. Em vez de focar em volume, a abordagem utiliza modelos preditivos para antecipar o comportamento do consumidor, otimizando a retenção de cohort e cortando o CAC em até 40% em startups do setor.</p>\n\n<p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>3. O NOVO CENÁRIO (O QUE MUDOU)</p>\n<p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Para os empreendedores, o jogo mudou de \"escala a qualquer custo\" para eficiência baseada em dados. O foco migra definitivamente para a retenção e saúde da base atual. Startups que adotam IA preditiva ganham vantagem competitiva significativa, exigindo menos capital de giro para crescer e construindo unidades econômicas muito mais sustentáveis a longo prazo.</p>\n\n<button class='mark-read-btn' id='mark-read-btn' onclick='closeNews()' style='margin-top: 40px; font-family: \"Syncopate\", sans-serif;'>Concluir Leitura Profunda</button>",
+        "color": "#00e676",
+        "read": false,
+        "date": "Sat, 12 Dec 2026 17:35:38 GMT"
+    },
+    {
+        "categoria": "Cultura, Liderança & Execução",
+        "nicho_primario": "Cultura, Liderança & Execução",
+        "subcategorias": [
+            "Gestão de Produto & Engenharia",
+            "Growth & Estratégia Go-to-Market"
+        ],
+        "headline": "A Revolução dos Design Systems Fluidos no Desenvolvimento de Produtos",
+        "body": "<h4 class='detail-section-title'>Dossiê Estratégico - Gestão de Produto & Engenharia</h4><p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>1. CONTEXTUALIZAÇÃO (O AMBIENTE ANTERIOR)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Historicamente, o desenvolvimento de produtos em grandes corporações sofria com processos de design rígidos e burocráticos. As equipes gastavam meses criando guias estáticos e burocracias visuais que desaceleravam o ciclo de entrega e afastavam o produto final das reais necessidades do usuário.</p><p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>2. O FATO (A SITUAÇÃO EM SI)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Grandes empresas estão rompendo com esse modelo tradicional ao adotar Design Systems fluidos e altamente dinâmicos. Essa nova abordagem prioriza o feedback contínuo do cliente e a modularidade, permitindo que as equipes de engenharia e produto implementem melhorias de interface e funcionalidades em uma fração do tempo anterior.</p><p style='color: #00ffcc; font-weight: bold; margin-bottom: 10px; margin-top: 25px; font-family: \"Syncopate\", sans-serif;'>3. O NOVO CENÁRIO (O QUE MUDOU)</p><p style='margin-bottom: 15px; color: #d0d0d0; line-height: 1.8; font-family: \"Mulish\", sans-serif;'>Para o ecossistema de startups e scale-ups, isso sinaliza uma mudança drástica na régua de competitividade. A agilidade na entrega e a centralidade no cliente deixaram de ser diferenciais para se tornarem obrigações de mercado, forçando empresas de todos os portes a revisarem seus processos de produto.</p><button class='mark-read-btn' id='mark-read-btn' onclick='closeNews()' style='margin-top: 40px; font-family: \"Syncopate\", sans-serif;'>Concluir Leitura Profunda</button>",
+        "color": "#00e676",
+        "read": false,
+        "date": "Sat, 12 Dec 2026 17:35:40 GMT"
     }
 ]
